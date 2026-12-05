@@ -1,8 +1,8 @@
 /* ===== EDIT THESE ===== */
 const CONFIG={
   name:'BeeYard.Cafe',
-  whatsapp:'918197898209',            // country code + number, digits only
-  phone:'+91 81978 98209',
+  whatsapp:'916366232288',            // country code + number, digits only
+  phone:'+91 6366232288',
   address:'1503/30, Outer Ring Road, Kengunte, Mallathahalli, Opp. Dr. Ambedkar Institute of Technology, Bengaluru',
   hours:'Mon–Sun · 10:30 AM – 9:30 PM',
   menuPages:11,                       // menu images: assets/menu/menu-01.jpeg … menu-11.jpeg
