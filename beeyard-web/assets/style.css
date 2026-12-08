@@ -229,3 +229,21 @@ footer a{display:block;text-decoration:none;padding:.1rem 0}footer a:hover{color
 .act:hover .ph{transform:rotate(8deg) scale(1.08)}
 .act h3{font-size:1.2rem}.act p{color:var(--muted);font-size:.95rem;line-height:1.35;margin-top:.2rem}
 @media(max-width:480px){.acts{grid-template-columns:1fr}.act .ph{width:96px}.hero.life{min-height:76vh;padding:4rem 0 7rem}}
+
+/* Life page: one photo per category */
+.catgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+.catgrid.rev .cphoto{order:2}
+.cphoto{position:relative;width:100%;max-width:500px;justify-self:center}
+.cphoto .ph{width:100%;aspect-ratio:1/.866;clip-path:var(--hex);transition:transform .6s}
+.cphoto:hover .ph{transform:rotate(-2deg) scale(1.03)}
+.cphoto::before,.cphoto::after{content:"";position:absolute;clip-path:var(--hex);aspect-ratio:1/.866;z-index:2;animation:float 7s ease-in-out infinite}
+.cphoto::before{width:30%;right:-2%;bottom:-6%;background:var(--honey)}
+.cphoto::after{width:16%;left:2%;top:-4%;background:var(--ink);animation-delay:-3s}
+.alist{list-style:none;padding:0;display:grid;gap:1.1rem}
+.alist li{position:relative;padding-left:2.1rem}
+.alist li::before{content:"";position:absolute;left:0;top:.5rem;width:1.15rem;aspect-ratio:1/.866;clip-path:var(--hex);background:var(--honey)}
+.alist h3{font-size:1.3rem}.alist p{color:var(--muted);margin-top:.1rem}
+@media(max-width:860px){.catgrid{grid-template-columns:1fr;gap:2rem}.catgrid.rev .cphoto{order:0}.cphoto{max-width:380px}}
+/* Home hero brand font */
+:root{--brand:'Dancing Script',cursive}
+.hero:not(.life) h1{font-family:var(--brand);font-weight:700;letter-spacing:0;font-size:clamp(3rem,15vw,11rem);line-height:1}
