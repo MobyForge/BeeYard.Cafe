@@ -8,10 +8,10 @@ const CONFIG={
   menuPages:11,                       // menu images: assets/menu/menu-01.jpeg … menu-11.jpeg
   /* Social profiles. TODO: replace with the café's real profile links */
   instagram:'https://www.instagram.com/beeyard.cafe?hvrq=MXM3bTNjcWRxZGQ4ZQ==',
-  facebook:'https://www.facebook.com/',
+  facebook:'https://www.facebook.com/BeeYard.Cafe/',
   /* Google. googleReview = https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID */
   googleMaps:'https://maps.app.goo.gl/qo4kEtqE7RNQBvvt9',
-  googleReview:'',
+  googleReview:'https://g.page/r/CawVmwUVEdeaEBM/review',
   /* Optional: fill ONLY with the real figures shown on the Google Business Profile */
   rating:'4.9',                          // e.g. '4.6'
   reviewCount:''                      // e.g. '120'
