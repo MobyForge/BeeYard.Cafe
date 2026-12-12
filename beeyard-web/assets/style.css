@@ -244,6 +244,4 @@ footer a{display:block;text-decoration:none;padding:.1rem 0}footer a:hover{color
 .alist li::before{content:"";position:absolute;left:0;top:.5rem;width:1.15rem;aspect-ratio:1/.866;clip-path:var(--hex);background:var(--honey)}
 .alist h3{font-size:1.3rem}.alist p{color:var(--muted);margin-top:.1rem}
 @media(max-width:860px){.catgrid{grid-template-columns:1fr;gap:2rem}.catgrid.rev .cphoto{order:0}.cphoto{max-width:380px}}
-/* Home hero brand font */
-:root{--brand:'Dancing Script',cursive}
-.hero:not(.life) h1{font-family:var(--brand);font-weight:700;letter-spacing:0;font-size:clamp(3rem,15vw,11rem);line-height:1}
+
